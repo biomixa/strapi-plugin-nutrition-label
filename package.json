@@ -1,0 +1,26 @@
+{
+  "name": "strapi-plugin-nutrition-label",
+  "version": "1.0.0",
+  "description": "Strapi 5 plugin that rounds nutrient amounts the way a US Nutrition or Supplement Facts label must print them (21 CFR 101.9(c)).",
+  "license": "MIT",
+  "author": "BIOMIXA",
+  "homepage": "https://biomixa.com/",
+  "repository": { "type": "git", "url": "git+https://github.com/biomixa/strapi-plugin-nutrition-label.git" },
+  "bugs": { "url": "https://github.com/biomixa/strapi-plugin-nutrition-label/issues" },
+  "keywords": ["strapi", "strapi-plugin", "strapi5", "nutrition-facts", "supplement-facts", "food-label", "fda", "rounding"],
+  "strapi": {
+    "kind": "plugin",
+    "name": "nutrition-label",
+    "displayName": "Nutrition Label",
+    "description": "Label rounding for US Nutrition and Supplement Facts panels."
+  },
+  "main": "./strapi-server.js",
+  "exports": {
+    "./strapi-server": "./strapi-server.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["strapi-server.js", "server", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "peerDependencies": { "@strapi/strapi": "^5.0.0" },
+  "engines": { "node": ">=18.0.0" }
+}
